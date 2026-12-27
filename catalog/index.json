@@ -1,6 +1,6 @@
 {
   "checkedOn": "2026-12-27",
-  "awaitingRightsReview": 110,
+  "awaitingRightsReview": 117,
   "games": [
     {
       "folder": "admin/checkers",
@@ -143,26 +143,6 @@
       ]
     },
     {
-      "folder": "admin/fractal-explorer",
-      "title": "Fractal Explorer",
-      "description": "Dive into the Mandelbrot and Julia sets: scroll to zoom, drag to pan, and morph Julia with your mouse. Smooth-colored, infinite detail.",
-      "author": "Batchly catalog",
-      "play": "https://batch-ly.com/play/fractal-explorer",
-      "type": "html",
-      "pythonDependencies": [],
-      "pythonMode": "script",
-      "pythonRuntime": "pyodide",
-      "omittedDevelopmentOrUnsupportedAssets": 0,
-      "files": [
-        {
-          "path": "index.html",
-          "bytes": 12020,
-          "sha256": "53bab370fd7db22cdeba1854e5382b477746eda2d30f418bc66ba3068ae56c9d",
-          "source": "published catalog HTML"
-        }
-      ]
-    },
-    {
       "folder": "admin/gomoku",
       "title": "Gomoku",
       "description": "Five-in-a-row on a big board against a computer that builds and blocks threats. Get five before it does.",
@@ -223,26 +203,6 @@
       ]
     },
     {
-      "folder": "admin/mastermind",
-      "title": "Mastermind",
-      "description": "Crack the hidden colour code in ten guesses. Black and white pegs tell you how close you are. A pure deduction classic.",
-      "author": "Batchly catalog",
-      "play": "https://batch-ly.com/play/mastermind",
-      "type": "html",
-      "pythonDependencies": [],
-      "pythonMode": "script",
-      "pythonRuntime": "pyodide",
-      "omittedDevelopmentOrUnsupportedAssets": 0,
-      "files": [
-        {
-          "path": "index.html",
-          "bytes": 42451,
-          "sha256": "01b28cd84050e8150cd9b661e7e3a7760014dceef5c7f42e94b5eaf39b3efabe",
-          "source": "published catalog HTML"
-        }
-      ]
-    },
-    {
       "folder": "admin/memory-match",
       "title": "Memory Match",
       "description": "Flip cards two at a time and find every matching pair from memory. Two grid sizes, smooth flips, and a move counter.",
@@ -263,46 +223,6 @@
       ]
     },
     {
-      "folder": "admin/minesweeper",
-      "title": "Minesweeper",
-      "description": "Classic minesweeper with a twist: the faster you clear a safe board, the higher your leaderboard score. First click is always safe.",
-      "author": "Batchly catalog",
-      "play": "https://batch-ly.com/play/minesweeper",
-      "type": "html",
-      "pythonDependencies": [],
-      "pythonMode": "script",
-      "pythonRuntime": "pyodide",
-      "omittedDevelopmentOrUnsupportedAssets": 0,
-      "files": [
-        {
-          "path": "index.html",
-          "bytes": 37150,
-          "sha256": "fd42515c3da0de052cb93e7d35b46f6caf3b2e457a16c59e27bd7ce0282ce1b6",
-          "source": "published catalog HTML"
-        }
-      ]
-    },
-    {
-      "folder": "admin/nonogram",
-      "title": "Nonogram",
-      "description": "Solve picture logic puzzles from the row and column clues to reveal a hidden image. Sizes from a gentle 5×5 up to a tricky 15×15.",
-      "author": "Batchly catalog",
-      "play": "https://batch-ly.com/play/nonogram",
-      "type": "html",
-      "pythonDependencies": [],
-      "pythonMode": "script",
-      "pythonRuntime": "pyodide",
-      "omittedDevelopmentOrUnsupportedAssets": 0,
-      "files": [
-        {
-          "path": "index.html",
-          "bytes": 52787,
-          "sha256": "9a672dff6069d6881c207263396c96cad8253380ba5ab8db16fc65c4e8699e14",
-          "source": "published catalog HTML"
-        }
-      ]
-    },
-    {
       "folder": "admin/passphrase",
       "title": "Passphrase",
       "description": "Generate strong passwords and diceware passphrases with real entropy figures. Nothing is stored or sent.",
@@ -318,26 +238,6 @@
           "path": "index.html",
           "bytes": 56120,
           "sha256": "056c5a5097a949eecb4fadc2a607346a09b0db76db1a8f77f8b521dcc0fc9412",
-          "source": "published catalog HTML"
-        }
-      ]
-    },
-    {
-      "folder": "admin/reversi",
-      "title": "Reversi",
-      "description": "Play Reversi (Othello) against a computer that thinks ahead. Flank your opponent's discs to flip them and own the most at the end.",
-      "author": "Batchly catalog",
-      "play": "https://batch-ly.com/play/reversi",
-      "type": "html",
-      "pythonDependencies": [],
-      "pythonMode": "script",
-      "pythonRuntime": "pyodide",
-      "omittedDevelopmentOrUnsupportedAssets": 0,
-      "files": [
-        {
-          "path": "index.html",
-          "bytes": 46270,
-          "sha256": "2cfec34a5438106293a6a7ff107fcddf32b380ba23a32162aa6a0d5e0385dd16",
           "source": "published catalog HTML"
         }
       ]
@@ -398,46 +298,6 @@
           "path": "index.html",
           "bytes": 37034,
           "sha256": "9d94ffeb6d8829a30a27bb0aae24c67e535bf92988c4e4ae11e6ea84991c98a5",
-          "source": "published catalog HTML"
-        }
-      ]
-    },
-    {
-      "folder": "admin/snake",
-      "title": "Snake",
-      "description": "The classic snake: eat, grow, and don't crash. Speeds up as you get longer, with a wrap-walls mode. Longest run tops the board.",
-      "author": "Batchly catalog",
-      "play": "https://batch-ly.com/play/snake",
-      "type": "html",
-      "pythonDependencies": [],
-      "pythonMode": "script",
-      "pythonRuntime": "pyodide",
-      "omittedDevelopmentOrUnsupportedAssets": 0,
-      "files": [
-        {
-          "path": "index.html",
-          "bytes": 37711,
-          "sha256": "5413bd055be7d1458a306d9b1c7834860bda18ae74ed099f5a7ab29c37563048",
-          "source": "published catalog HTML"
-        }
-      ]
-    },
-    {
-      "folder": "admin/sokoban",
-      "title": "Sokoban",
-      "description": "Push every crate onto its goal, but you can only push, never pull. Twelve hand-built levels with undo and a move counter.",
-      "author": "Batchly catalog",
-      "play": "https://batch-ly.com/play/sokoban",
-      "type": "html",
-      "pythonDependencies": [],
-      "pythonMode": "script",
-      "pythonRuntime": "pyodide",
-      "omittedDevelopmentOrUnsupportedAssets": 0,
-      "files": [
-        {
-          "path": "index.html",
-          "bytes": 50164,
-          "sha256": "20642ed0710aa718030651abf039a49fb2451aa094249af49168f8e91fb3e878",
           "source": "published catalog HTML"
         }
       ]
